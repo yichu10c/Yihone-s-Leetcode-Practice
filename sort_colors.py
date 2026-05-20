@@ -22,31 +22,11 @@ class Solution:
     - Space: O(1) — in-place
     """
     def sortColors(self, nums: List[int]) -> None:
-        low, mid, high = 0, 0, len(nums) - 1
-
-        while mid <= high:
-            if nums[mid] == 0:
-                # Swap with low; both low and mid move forward
-                nums[low], nums[mid] = nums[mid], nums[low]
-                low += 1
-                mid += 1
-            elif nums[mid] == 1:
-                # Just move mid forward (1 is in the middle section)
-                mid += 1
-            else:  # nums[mid] == 2
-                # Swap with high; mid stays put to re-examine swapped element
-                nums[mid], nums[high] = nums[high], nums[mid]
-                high -= 1
+        # TODO: Implement your solution here
+        pass
 
 
 # ── Helper functions for testing ──────────────────────────────────────────────
-
-def print_state(nums: List[int], low: int, mid: int, high: int, label: str = ""):
-    if label:
-        print(f"  {label}: ", end="")
-    else:
-        print(f"  [{low},{mid},{high}]: ", end="")
-    print(nums)
 
 if __name__ == "__main__":
     sol = Solution()

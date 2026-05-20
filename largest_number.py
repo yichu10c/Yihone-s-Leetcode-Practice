@@ -20,28 +20,8 @@ class Solution:
     - Space: O(n) for string conversion + sorted result
     """
     def largestNumber(self, nums: List[int]) -> str:
-        from functools import cmp_to_key
-
-        # Convert all to strings for concatenation comparison
-        strs = list(map(str, nums))
-
-        # Custom comparator: a before b if "ab" is larger than "ba"
-        def compare(a: str, b: str) -> int:
-            if a + b > b + a:
-                return -1   # a should come before b
-            elif a + b < b + a:
-                return 1    # b should come before a
-            else:
-                return 0
-
-        # Sort strings using custom comparator
-        strs.sort(key=cmp_to_key(compare))
-
-        # Edge case: all zeros — avoid leading zeros like "00..."
-        if strs[0] == "0":
-            return "0"
-
-        return "".join(strs)
+        # TODO: Implement your solution here
+        pass
 
 
 # ── Helper functions for testing ──────────────────────────────────────────────
@@ -61,5 +41,3 @@ if __name__ == "__main__":
     # Single element
     print(sol.largestNumber([0]))  # → "0"
     print(sol.largestNumber([0, 0, 0]))  # → "0"
-
-    # Tricky: [3, 30, 34, 5, 9] — 9 is largest first digit, so it goes front
