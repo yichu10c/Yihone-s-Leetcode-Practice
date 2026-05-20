@@ -1,0 +1,20 @@
+Add Two Numbers - Add two numbers represented as linked lists
+Remove Nth Node From End of List - Remove the nth node from the end in one pass
+Swap Nodes in Pairs - Swap every two adjacent nodes
+Rotate List - Rotate list to the right by k places
+Reverse Linked List II - Reverse a linked list from position m to n
+Partition List - Partition list around value x
+Copy List with Random Pointer - Deep copy a linked list with random pointers
+Linked List Cycle II - Find where the cycle begins
+Reorder List - Reorder L0→L1→...→Ln to L0→Ln→L1→Ln-1...
+Sort List - Sort a linked list in O(n log n) time
+Insertion Sort List - Sort using insertion sort
+Remove Duplicates from Sorted List II - Remove all duplicate nodes
+Odd Even Linked List - Group odd and even positioned nodes together
+Add Two Numbers II - Like #1 but numbers stored in forward order
+Split Linked List in Parts - Split into k consecutive parts
+Design Browser History - Implement browser navigation using linked list
+Reverse Nodes in k-Group - Reverse nodes in groups of k
+Delete the Middle Node of a Linked List - Remove the middle node
+LRU Cache - Implement LRU cache (uses doubly linked list + hash map)
+Flatten a Multilevel Doubly Linked List - Flatten multi-level list
